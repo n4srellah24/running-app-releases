@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "3.0.0",
-  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.0.0.apk",
-  "notes": "Now an interval beeper: set distance per rep, reps and rest. It beeps GO, beeps STOP when GPS says the distance is done, counts down the rest, and says your rep time and pace."
+  "versionCode": 6,
+  "versionName": "3.1.0",
+  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.1.0.apk",
+  "notes": "Simple, clear interval beeper: one screen, a voice that says Get ready, 3-2-1, Start and Stop. Rest, louder beeps, and a new track-coloured design."
 }
