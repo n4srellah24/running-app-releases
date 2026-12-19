@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-2.1.0.apk",
-  "notes": "Your route is drawn in orange, during and after a run, on top of every route you have ever run in green."
+  "versionCode": 5,
+  "versionName": "3.0.0",
+  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.0.0.apk",
+  "notes": "Now an interval beeper: set distance per rep, reps and rest. It beeps GO, beeps STOP when GPS says the distance is done, counts down the rest, and says your rep time and pace."
 }
