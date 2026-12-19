@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-2.0.0.apk",
-  "notes": "NB Running is now built on FitoTrack: better maps during and after a run, voice announcements, intervals, pause. Your own features (orange route, green history, 400 m pings, plan by paste) come back in the next updates."
+  "versionCode": 4,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-2.1.0.apk",
+  "notes": "Your route is drawn in orange, during and after a run, on top of every route you have ever run in green."
 }
