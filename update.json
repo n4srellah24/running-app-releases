@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "3.2.0",
-  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.2.0.apk",
-  "notes": "Sound setting: Headphones (only you hear it) or Loud speaker. Starts faster: GPS warms up when the app opens and the countdown is 5 seconds. New simple design with voice cues."
+  "versionCode": 8,
+  "versionName": "3.3.0",
+  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.3.0.apk",
+  "notes": "Your sessions are now saved: see your last session and best rep on the Workout tab, and every session in the new History tab. Calmer, easier-on-the-eyes colours."
 }
