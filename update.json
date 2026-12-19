@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "3.1.0",
-  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.1.0.apk",
-  "notes": "Simple, clear interval beeper: one screen, a voice that says Get ready, 3-2-1, Start and Stop. Rest, louder beeps, and a new track-coloured design."
+  "versionCode": 7,
+  "versionName": "3.2.0",
+  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.2.0.apk",
+  "notes": "Sound setting: Headphones (only you hear it) or Loud speaker. Starts faster: GPS warms up when the app opens and the countdown is 5 seconds. New simple design with voice cues."
 }
