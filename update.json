@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-1.1.0.apk",
+  "notes": "GPS tracking with the screen off, live map with your route in orange, history map of every run in green, run summary (distance, time, average pace), pause/resume."
+}
