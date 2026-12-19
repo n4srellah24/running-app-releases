@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "3.4.0",
-  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.4.0.apk",
-  "notes": "Delete sessions from History: long-press one (or tap Select), pick as many as you like, then Delete and confirm."
+  "versionCode": 10,
+  "versionName": "3.5.0",
+  "apkUrl": "https://github.com/n4srellah24/running-app-releases/raw/main/running-app-3.5.0.apk",
+  "notes": "New Night lane design: black screen, teal ring around the distance, round Start button, cleaner History."
 }
